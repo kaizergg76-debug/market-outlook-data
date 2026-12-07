@@ -1,18 +1,22 @@
 {
- "made_at": "2026-12-05T13:11:21+09:00",
- "target": "",
- "result": "NOCHANGE",
- "reason": "[us] 이미 최신(2026-12-05 07:52) / [pre] 지금은 새로 낼 때가 아님",
- "done": [],
- "made": {},
+ "made_at": "2026-12-07T12:13:48+09:00",
+ "target": "pre: 12/8(화)",
+ "result": "PUBLISH",
+ "reason": "[us] 지금은 새로 낼 때가 아님 / [pre] 새로 계산해 저장",
+ "done": [
+  "pre"
+ ],
+ "made": {
+  "pre": "2026-12-07 12:13"
+ },
  "yahoo_http": 200,
  "log_tail": [
-  "한국시간 2026-12-05 13:11 기준 계산",
-  "[us] 이미 최신(2026-12-05 07:52)",
-  "[pre] 지금은 새로 낼 때가 아님",
-  "RESULT=NOCHANGE",
+  "한국시간 2026-12-07 12:13 기준 계산",
+  "[us] 지금은 새로 낼 때가 아님",
+  "[pre] 새로 계산해 저장",
+  "RESULT=PUBLISH",
   "NEW_FILE=work/outlook_latest.json",
-  "SUMMARY={\"done\": [], \"made\": {}, \"target_ko\": {}}",
-  "RESULT=NOCHANGE"
+  "SUMMARY={\"done\": [\"pre\"], \"made\": {\"pre\": \"2026-12-07 12:13\"}, \"target_ko\": {\"pre\": \"12/8(화)\"}}",
+  "RESULT=PUBLISH"
  ]
 }
